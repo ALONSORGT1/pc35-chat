@@ -1,6 +1,6 @@
 // Modo claro / oscuro. Se carga en <head> (sin "module") para fijar el tema antes del primer pintado.
 (function () {
-  var KEY = "pc35-chat-tema";
+  var KEY = "pc35-tema";
   var raiz = document.documentElement;
   function leer() { try { return localStorage.getItem(KEY); } catch (e) { return null; } }
   function guardar(v) { try { localStorage.setItem(KEY, v); } catch (e) { /* almacenamiento bloqueado: solo se pierde la preferencia */ } }
